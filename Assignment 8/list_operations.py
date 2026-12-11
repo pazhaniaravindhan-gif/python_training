@@ -1,0 +1,10 @@
+n=int(input())
+arr=list(map(int,input().split()))
+add=int(input())
+arr.append(add)
+value,pos=map(int,input().split())
+arr.insert(pos,value)
+remove=int(input())
+arr.remove(remove)
+for i in arr:
+  print(i,end =" ")
